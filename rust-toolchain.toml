@@ -2,4 +2,4 @@
 [toolchain]
 channel = "stable"
 components = [ "rust-src", "llvm-tools-preview" ]
-targets = [ "thumbv7m-none-eabi" ]
+targets = [ "thumbv7em-none-eabihf" ]
